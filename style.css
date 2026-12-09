@@ -1,0 +1,35 @@
+body { font-family: "Segoe UI", Arial, sans-serif; background: #eef4f1; color: #16302b; margin: 24px; }
+table { border-collapse: separate; border-spacing: 3px; margin: 0 auto 28px auto; background: #fff; border: 1px solid #0b4f4a; padding: 3px; }
+table, td, th { border-color: transparent; }
+caption { font-size: 18px; font-weight: 700; padding: 10px 0; color: #0b3b37; }
+caption .institution { font-size: 13px; font-weight: 400; color: #5f7a74; }
+th.xAxis { background: #0b4f4a; color: #fff; font-size: 12px; padding: 9px 6px; min-width: 105px; }
+th.yAxis { background: #14332f; color: #fff; font-size: 12px; padding: 6px; width: 70px; }
+td { text-align: center; vertical-align: middle; padding: 8px 6px; font-size: 11px; color: #fff; line-height: 1.35; background: #0f766e; }
+thead td { background: transparent; }
+td.empty { background: repeating-linear-gradient(135deg,#f7faf9 0 6px,#ebf1ef 6px 12px); color: #aebfba; height: 40px; }
+td.empty span { color: #aebfba; font-size: 11px; }
+td.break { background: repeating-linear-gradient(135deg,#fdeeee 0 6px,#f9dede 6px 12px); height: 40px; }
+td.break span { color: #c62828; font-size: 15px; font-weight: 700; }
+.studentsset { font-size: 11px; font-weight: 400; }
+.line2 .subject { display: block; font-size: 12px; font-weight: 700; margin: 3px 0; }
+.activitytag { display: block; font-size: 12px; font-weight: 400; }
+.room, .line3 { display: block; font-size: 12px; font-weight: 700; }
+td.foot, tr.foot td { background: #eef4f1; color: #3d5a54; font-size: 12px; }
+a { color: #0b6b63; }
+@media print { body { background: #fff; margin: 0; } table { page-break-inside: avoid; } }
+td[class$="0"] { background: #0f766e; }
+td[class$="1"] { background: #b45309; }
+td[class$="2"] { background: #9d174d; }
+td[class$="3"] { background: #4d7c0f; }
+td[class$="4"] { background: #1d4ed8; }
+td[class$="5"] { background: #b91c1c; }
+td[class$="6"] { background: #6d28d9; }
+td[class$="7"] { background: #0e7490; }
+td[class$="8"] { background: #a16207; }
+td[class$="9"] { background: #334155; }
+table:not([id]) { display: none; }
+p, ul { max-width: 900px; margin-left: auto; margin-right: auto; }
+ul { columns: 2; line-height: 1.8; }
+p.back { text-align: center; }
+body::before { content: "Sherubtse College"; display: block; text-align: center; font-size: 30px; font-weight: 700; letter-spacing: 1px; color: #0b3b37; padding: 18px 0 14px; margin-bottom: 18px; border-bottom: 4px solid #0b4f4a; }
